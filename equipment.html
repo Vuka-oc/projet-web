@@ -3,11 +3,225 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Titre de mon site</title>
+  <title>Elden Ring - Equipment</title>
   <link rel="stylesheet" href="style.css">
-  <script src="scripte.js" defer></script>
+  <script src="script.js" defer></script>
 </head>
 <body>
 
+  <!-- Top Navigation Bar (Same for every page) -->
+  <header>
+      <nav class="navbar">
+          <div class="nav-left">
+              <a href="index.html" class="logo">
+                  <img src="img/logo.png" alt="Elden Ring Guide" id="site-logo">
+              </a>
+              <button id="lang-toggle" type="button">FR / EN</button>
+          </div>
+
+          <div class="nav-links">
+              <a href="index.html" class="nav-btn" data-i18n="nav_home">Home Page</a>
+              <a href="equipment.html" class="nav-btn" data-i18n="nav_equipment">Equipment</a>
+              <a href="zones.html" class="nav-btn" data-i18n="nav_zones">Zones</a>
+              <a href="ameliorations.html" class="nav-btn" data-i18n="nav_improvements">Optional improvements</a>
+          </div>
+
+          <div class="nav-right">
+              <button id="dark-mode-toggle" type="button" data-i18n="dark_mode">Dark mode</button>
+          </div>
+      </nav>
+  </header>
+
+  <!-- Four Vertical Equipment Sections -->
+  <main class="equipment-main">
+
+      <!-- 1. Bloodhound's Fang -->
+      <section class="equip-section">
+          <h1 class="section-title" data-i18n="bhf_title">Bloodhound's fang</h1>
+
+          <div class="section-text">
+              <p data-i18n="bhf_desc">
+                  Write your description, location, and stats for Bloodhound's Fang here...
+              </p>
+              <p class="upgrade-link-wrap">
+                  <a href="amelarmes.html" class="upgrade-link" data-i18n="bhf_upgrade">How to upgrade the weapon</a>
+              </p>
+          </div>
+
+          <div class="media-bottom-row">
+              <div class="media-left">
+                  <figure class="media-slot">
+                      <img src="bloodhounds-fang.png" alt="Bloodhound's Fang">
+                      <figcaption data-i18n="img_weapon">Image of the weapon</figcaption>
+                  </figure>
+              </div>
+
+              <div class="media-right">
+                  <figure class="media-slot">
+                      <img src="bloodhounds-fang-map.png" alt="Bloodhound's Fang map location">
+                      <figcaption data-i18n="img_map">Screenshot of the map</figcaption>
+                  </figure>
+              </div>
+          </div>
+      </section>
+
+      <!-- 2. Radahn's Armor Set -->
+      <section class="equip-section">
+          <h2 class="section-title" data-i18n="radahn_title">Radahn's armor set</h2>
+
+          <div class="section-text">
+              <p data-i18n="radahn_desc">
+                  Write your description, location, and endurance needed to wear Radahn's armor set here...
+              </p>
+          </div>
+
+          <div class="media-bottom-row">
+              <div class="media-left">
+                  <figure class="media-slot">
+                      <img src="radahn-armor.png" alt="Radahn's armor set">
+                      <figcaption data-i18n="img_armor">Image of the armor set</figcaption>
+                  </figure>
+              </div>
+
+              <div class="media-right">
+                  <figure class="media-slot">
+                      <img src="radahn-armor-map.png" alt="Radahn's armor set map location">
+                      <figcaption data-i18n="img_map">Screenshot of the map</figcaption>
+                  </figure>
+              </div>
+          </div>
+      </section>
+
+      <!-- 3. Talismans -->
+      <section class="equip-section">
+          <h2 class="section-title" data-i18n="talismans_title">Talismans</h2>
+
+          <div class="item-list">
+              <div class="item-entry">
+                  <strong data-i18n="tal_1_name">Talisman 1</strong>
+                  <span data-i18n="tal_1_desc">Write description and where to get it...</span>
+              </div>
+              <div class="item-entry">
+                  <strong data-i18n="tal_2_name">Talisman 2</strong>
+                  <span data-i18n="tal_2_desc">Write description and where to get it...</span>
+              </div>
+              <div class="item-entry">
+                  <strong data-i18n="tal_3_name">Talisman 3</strong>
+                  <span data-i18n="tal_3_desc">Write description and where to get it...</span>
+              </div>
+              <div class="item-entry">
+                  <strong data-i18n="tal_4_name">Talisman 4</strong>
+                  <span data-i18n="tal_4_desc">Write description and where to get it...</span>
+              </div>
+          </div>
+
+          <div class="media-bottom-row">
+              <div class="media-left">
+                  <div class="multi-grid four-grid">
+                      <figure class="media-slot">
+                          <img src="talisman-1.png" alt="Talisman 1">
+                          <figcaption data-i18n="tal_1_name">Talisman 1</figcaption>
+                      </figure>
+                      <figure class="media-slot">
+                          <img src="talisman-2.png" alt="Talisman 2">
+                          <figcaption data-i18n="tal_2_name">Talisman 2</figcaption>
+                      </figure>
+                      <figure class="media-slot">
+                          <img src="talisman-3.png" alt="Talisman 3">
+                          <figcaption data-i18n="tal_3_name">Talisman 3</figcaption>
+                      </figure>
+                      <figure class="media-slot">
+                          <img src="talisman-4.png" alt="Talisman 4">
+                          <figcaption data-i18n="tal_4_name">Talisman 4</figcaption>
+                      </figure>
+                  </div>
+              </div>
+
+              <div class="media-right">
+                  <div class="multi-grid four-grid">
+                      <figure class="media-slot">
+                          <img src="talisman-1-map.png" alt="Talisman 1 map">
+                          <figcaption data-i18n="img_map">Screenshot of the map</figcaption>
+                      </figure>
+                      <figure class="media-slot">
+                          <img src="talisman-2-map.png" alt="Talisman 2 map">
+                          <figcaption data-i18n="img_map">Screenshot of the map</figcaption>
+                      </figure>
+                      <figure class="media-slot">
+                          <img src="talisman-3-map.png" alt="Talisman 3 map">
+                          <figcaption data-i18n="img_map">Screenshot of the map</figcaption>
+                      </figure>
+                      <figure class="media-slot">
+                          <img src="talisman-4-map.png" alt="Talisman 4 map">
+                          <figcaption data-i18n="img_map">Screenshot of the map</figcaption>
+                      </figure>
+                  </div>
+              </div>
+          </div>
+      </section>
+
+      <!-- 4. Sacred Physik Flask -->
+      <section class="equip-section">
+          <h2 class="section-title" data-i18n="physik_title">Sacred Physik flask</h2>
+
+          <div class="item-list">
+              <div class="item-entry">
+                  <strong data-i18n="seed_1_name">Sacred seed 1</strong>
+                  <span data-i18n="seed_1_desc">Write description and where to get it...</span>
+              </div>
+              <div class="item-entry">
+                  <strong data-i18n="seed_2_name">Sacred seed 2</strong>
+                  <span data-i18n="seed_2_desc">Write description and where to get it...</span>
+              </div>
+          </div>
+
+          <div class="media-bottom-row">
+              <div class="media-left">
+                  <div class="multi-grid two-grid">
+                      <figure class="media-slot">
+                          <img src="seed-1.png" alt="Sacred seed 1">
+                          <figcaption data-i18n="seed_1_name">Sacred seed 1</figcaption>
+                      </figure>
+                      <figure class="media-slot">
+                          <img src="seed-2.png" alt="Sacred seed 2">
+                          <figcaption data-i18n="seed_2_name">Sacred seed 2</figcaption>
+                      </figure>
+                  </div>
+              </div>
+
+              <div class="media-right">
+                  <div class="multi-grid two-grid">
+                      <figure class="media-slot">
+                          <img src="seed-1-map.png" alt="Sacred seed 1 map">
+                          <figcaption data-i18n="img_map">Screenshot of the map</figcaption>
+                      </figure>
+                      <figure class="media-slot">
+                          <img src="seed-2-map.png" alt="Sacred seed 2 map">
+                          <figcaption data-i18n="img_map">Screenshot of the map</figcaption>
+                      </figure>
+                  </div>
+              </div>
+          </div>
+      </section>
+
+  </main>
+
+  <!-- Bottom Subsection (Same for every page) -->
+  <footer class="bottom-bar">
+      <div class="sources-section">
+          <h3 data-i18n="sources_title">Sources</h3>
+          <p id="sources-content">
+              <!-- Add your sources here later -->
+          </p>
+      </div>
+
+      <div class="text-size-section">
+          <label for="font-slider" data-i18n="text_size">Text size</label>
+          <input type="range" id="font-slider" min="75" max="150" value="100">
+          <span id="font-percentage">100%</span>
+      </div>
+  </footer>
+
+  <script src="scrypt.js"></script>
 </body>
 </html>
