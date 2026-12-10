@@ -3,11 +3,100 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Titre de mon site</title>
+  <title>Elden Ring - Zones</title>
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
 <body>
+  
+  <!-- Top Navigation Bar (Same for every page) -->
+  <header>
+      <nav class="navbar">
+          <div class="nav-left">
+              <a href="index.html" class="logo">
+                  <img src="logo.png" alt="Elden Ring Guide" id="site-logo">
+              </a>
+              <button id="lang-toggle" type="button">FR / EN</button>
+          </div>
 
+          <div class="nav-links">
+              <a href="index.html" class="nav-btn" data-i18n="nav_home">Home Page</a>
+              <a href="equipment.html" class="nav-btn" data-i18n="nav_equipment">Equipment</a>
+              <a href="zones.html" class="nav-btn" data-i18n="nav_zones">Zones</a>
+              <a href="ameliorations.html" class="nav-btn" data-i18n="nav_improvements">Optional improvements</a>
+          </div>
+
+          <div class="nav-right">
+              <button id="dark-mode-toggle" type="button" data-i18n="dark_mode">Dark mode</button>
+          </div>
+      </nav>
+  </header>
+
+  <!-- Main Zones Content -->
+  <main class="zones-main">
+
+      <!-- Intro / Page Explanation at the Top -->
+      <section class="zones-intro">
+          <h1 data-i18n="zones_page_title">Zones</h1>
+          <p data-i18n="zones_intro_text">
+              Write a short explanation here of what this page covers (for example, the recommended order of zones for a beginner and where to go)...
+          </p>
+      </section>
+
+      <!-- Zone 1 Row -->
+      <section class="zone-row">
+          <div class="zone-info">
+              <h2 class="zone-name" data-i18n="zone_1_title">Zone 1</h2>
+              <p class="zone-desc" data-i18n="zone_1_desc">
+                  Write where to go, what to do here, and tips for this zone...
+              </p>
+          </div>
+
+          <div class="zone-media">
+              <figure class="media-slot">
+                  <img src="zone-1-map.png" alt="Zone 1 map screenshot">
+                  <figcaption data-i18n="img_map">Screenshot of the map</figcaption>
+              </figure>
+          </div>
+      </section>
+
+      <!-- Zone 2 Row -->
+      <section class="zone-row">
+          <div class="zone-info">
+              <h2 class="zone-name" data-i18n="zone_2_title">Zone 2</h2>
+              <p class="zone-desc" data-i18n="zone_2_desc">
+                  Write where to go, what to do here, and tips for this zone...
+              </p>
+          </div>
+
+          <div class="zone-media">
+              <figure class="media-slot">
+                  <img src="zone-2-map.png" alt="Zone 2 map screenshot">
+                  <figcaption data-i18n="img_map">Screenshot of the map</figcaption>
+              </figure>
+          </div>
+      </section>
+
+      <!-- Duplicate a <section class="zone-row"> block above to add Zone 3, Zone 4, etc. -->
+
+  </main>
+
+  <!-- Bottom Subsection (Same for every page) -->
+  <footer class="bottom-bar">
+      <div class="sources-section">
+          <h3 data-i18n="sources_title">Sources</h3>
+          <p id="sources-content">
+              <!-- Add your sources here later -->
+          </p>
+      </div>
+
+      <div class="text-size-section">
+          <label for="font-slider" data-i18n="text_size">Text size</label>
+          <input type="range" id="font-slider" min="75" max="150" value="100">
+          <span id="font-percentage">100%</span>
+      </div>
+  </footer>
+
+  <script src="scrypt.js"></script>
 </body>
 </html>

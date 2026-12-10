@@ -42,6 +42,12 @@ const translations = {
         img_weapon: "Image of the weapon",
         img_armor: "Image of the armor set",
         img_map: "Screenshot of the map",
+        zones_page_title: "Zones",
+        zones_intro_text: "Write a short explanation here of what this page covers (for example, the recommended order of zones for a beginner and where to go)...",
+        zone_1_title: "Zone 1",
+        zone_1_desc: "Write where to go, what to do here, and tips for this zone...",
+        zone_2_title: "Zone 2",
+        zone_2_desc: "Write where to go, what to do here, and tips for this zone...",
     },
     fr: {
         nav_home: "Page d'accueil",
@@ -85,6 +91,12 @@ const translations = {
         img_weapon: "Image de l'arme",
         img_armor: "Image de l'armure",
         img_map: "Capture d'écran de la carte",
+        zones_page_title: "Zones",
+        zones_intro_text: "Écrivez ici une brève explication de ce que contient cette page (par exemple, l'ordre recommandé des zones pour débuter et où aller)...",
+        zone_1_title: "Zone 1",
+        zone_1_desc: "Écrivez où aller, quoi faire ici et des conseils pour cette zone...",
+        zone_2_title: "Zone 2",
+        zone_2_desc: "Écrivez où aller, quoi faire ici et des conseils pour cette zone...",
     }
 };
 
@@ -113,29 +125,50 @@ if (langBtn) {
     });
 }
 
-// 3. Text Size Slider Event
+// 3. Text Size Slider Event (Saved across pages with localStorage)
 const fontSlider = document.getElementById("font-slider");
 const fontPercentage = document.getElementById("font-percentage");
 
-if (fontSlider && fontPercentage) {
+function applyFontSize(sizeValue) {
+    const clampedSize = Math.min(150, Math.max(75, Number(sizeValue) || 100));
+    if (fontSlider) {
+        fontSlider.value = clampedSize;
+    }
+    if (fontPercentage) {
+        fontPercentage.textContent = `${clampedSize}%`;
+    }
+    document.documentElement.style.fontSize = `${clampedSize}%`;
+    localStorage.setItem("siteFontSize", String(clampedSize));
+}
+
+const savedFontSize = localStorage.getItem("siteFontSize") || "100";
+applyFontSize(savedFontSize);
+
+if (fontSlider) {
     fontSlider.addEventListener("input", () => {
-        const sizeValue = fontSlider.value;
-        fontPercentage.textContent = `${sizeValue}%`;
-        // Scales the base font size of the whole page
-        document.documentElement.style.fontSize = `${sizeValue}%`;
+        applyFontSize(fontSlider.value);
     });
 }
 
-// 4. Dark Mode Toggle Event
+// 4. Dark Mode Toggle Event (Saved across pages with localStorage)
 const darkModeBtn = document.getElementById("dark-mode-toggle");
+
+function applyDarkMode(isDark) {
+    document.body.classList.toggle("dark-theme", isDark);
+    if (darkModeBtn) {
+        darkModeBtn.setAttribute("data-i18n", isDark ? "light_mode" : "dark_mode");
+    }
+    localStorage.setItem("siteDarkMode", isDark ? "enabled" : "disabled");
+    updateLanguage(currentLang);
+}
+
+const savedDarkMode = localStorage.getItem("siteDarkMode") === "enabled";
+applyDarkMode(savedDarkMode);
+
 if (darkModeBtn) {
     darkModeBtn.addEventListener("click", () => {
-        document.body.classList.toggle("dark-theme");
-        const isDark = document.body.classList.contains("dark-theme");
-        
-        // Update button text based on mode and current language
-        darkModeBtn.setAttribute("data-i18n", isDark ? "light_mode" : "dark_mode");
-        updateLanguage(currentLang);
+        const isCurrentlyDark = document.body.classList.contains("dark-theme");
+        applyDarkMode(!isCurrentlyDark);
     });
 }
 

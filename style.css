@@ -427,3 +427,69 @@ body {
         grid-template-columns: 1fr;
     }
 }
+
+/* =========================================
+   9. ZONES PAGE LAYOUT
+   ========================================= */
+.zones-main {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.zones-intro {
+    padding: 1.5rem 2rem;
+    background-color: var(--bg-panel);
+    border-bottom: 2px solid var(--border-color);
+}
+
+.zones-intro h1 {
+    font-size: 2rem;
+    color: var(--gold-primary);
+    margin-bottom: 0.6rem;
+}
+
+.zones-intro p {
+    line-height: 1.6;
+}
+
+.zone-row {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 1.5rem;
+    align-items: start;
+    padding: 1.8rem 2rem;
+    border-bottom: 2px solid var(--border-color);
+    background-color: var(--bg-main);
+}
+
+.zone-row:nth-child(odd) {
+    background-color: var(--bg-panel);
+}
+
+.zone-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.zone-name {
+    font-size: 1.6rem;
+    color: var(--gold-primary);
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 0.35rem;
+}
+
+.zone-desc {
+    line-height: 1.65;
+}
+
+.zone-media .media-slot img {
+    height: 200px;
+}
+
+@media (max-width: 768px) {
+    .zone-row {
+        grid-template-columns: 1fr;
+    }
+}
