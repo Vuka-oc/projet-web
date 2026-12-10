@@ -1,0 +1,302 @@
+/* =========================================
+   1. COLOR VARIABLES (Light & Dark Themes)
+   ========================================= */
+:root {
+    /* Light Mode: Warm Parchment & Elden Gold */
+    --bg-main: #f4efe6;
+    --bg-panel: #e8decb;
+    --bg-nav: #241f1c;
+    --text-main: #241f1c;
+    --text-muted: #574c41;
+    --gold-primary: #b8860b;
+    --gold-bright: #e5b84b;
+    --border-color: #8c6d3f;
+    --btn-text: #ffffff;
+}
+
+body.dark-theme {
+    /* Dark Mode: Deep Obsidian & Glowing Amber (Matches logo.png) */
+    --bg-main: #121116;
+    --bg-panel: #1b1922;
+    --bg-nav: #0b0a0e;
+    --text-main: #f0e6d2;
+    --text-muted: #b5a893;
+    --gold-primary: #d4a338;
+    --gold-bright: #ffdf73;
+    --border-color: #7a5c29;
+    --btn-text: #121116;
+}
+
+/* =========================================
+   2. GENERAL RESET & BASE STYLES
+   ========================================= */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    transition: background-color 0.25s, color 0.25s;
+}
+
+/* =========================================
+   3. TOP NAVIGATION BAR
+   ========================================= */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--bg-nav);
+    border-bottom: 2px solid var(--gold-primary);
+    padding: 0.6rem 1.2rem;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.nav-left,
+.nav-links,
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+#site-logo {
+    height: 45px;
+    width: auto;
+    border-radius: 4px;
+    border: 1px solid var(--gold-primary);
+    display: block;
+}
+
+.nav-btn,
+#lang-toggle,
+#dark-mode-toggle {
+    text-decoration: none;
+    background-color: transparent;
+    color: #f0e6d2;
+    border: 1px solid var(--gold-primary);
+    padding: 0.45rem 0.85rem;
+    font-family: inherit;
+    font-size: 0.95rem;
+    cursor: pointer;
+    border-radius: 3px;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.nav-btn:hover,
+#lang-toggle:hover,
+#dark-mode-toggle:hover {
+    background-color: var(--gold-primary);
+    color: #121116;
+}
+
+/* =========================================
+   4. MAIN GRID LAYOUT (Matches Sketch)
+   ========================================= */
+.main-grid {
+    display: grid;
+    grid-template-columns: 1fr 2fr; /* Left box is 1/3, Right side is 2/3 */
+    flex: 1;
+    border-bottom: 2px solid var(--border-color);
+}
+
+/* Left Enclosed Box: Description of the game */
+.description-box {
+    background-color: var(--bg-panel);
+    border-right: 2px solid var(--border-color);
+    padding: 1.5rem;
+}
+
+.description-box h2 {
+    color: var(--gold-primary);
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 0.5rem;
+    margin-bottom: 1rem;
+    font-size: 1.3rem;
+}
+
+.description-box p {
+    line-height: 1.6;
+}
+
+/* Right Side Column */
+.right-column {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* Title & Navigation Questions Area */
+.hero-section {
+    padding: 1.8rem 2rem;
+}
+
+.title-block {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.title-block h1 {
+    font-size: 2.6rem;
+    color: var(--gold-primary);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 0 0 10px rgba(212, 163, 56, 0.25);
+}
+
+.subtitle {
+    font-size: 1.25rem;
+    font-style: italic;
+    color: var(--text-muted);
+    margin-top: 0.3rem;
+}
+
+/* Question List & Buttons */
+.question-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.question-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    font-size: 1.1rem;
+}
+
+.action-btn {
+    text-decoration: none;
+    background-color: var(--gold-primary);
+    color: var(--btn-text);
+    font-weight: bold;
+    padding: 0.5rem 1.1rem;
+    border: 2px solid var(--gold-bright);
+    border-radius: 4px;
+    white-space: nowrap;
+    transition: transform 0.15s, background-color 0.2s;
+}
+
+.action-btn:hover {
+    background-color: var(--gold-bright);
+    color: #121116;
+    transform: scale(1.04);
+}
+
+/* =========================================
+   5. DARK PATTERN: EYE-PAIN VIBRANT BLUE BOX
+   ========================================= */
+.clickbait-box {
+    border-top: 3px solid #00ffff;
+    background: linear-gradient(135deg, #001eff, #0055ff);
+    padding: 2rem;
+    text-align: center;
+    color: #ffffff;
+    box-shadow: inset 0 0 25px #00ffff;
+}
+
+.clickbait-box h2 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 2rem;
+    text-transform: uppercase;
+    color: #ffff00; /* High-contrast yellow on electric blue */
+    text-shadow: 2px 2px 0px #000080;
+    margin-bottom: 1.2rem;
+}
+
+.clickbait-btn {
+    display: inline-block;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.5rem;
+    font-weight: 900;
+    text-decoration: none;
+    background-color: #00ffff;
+    color: #0000cc;
+    padding: 0.9rem 2.2rem;
+    border: 4px solid #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 0 20px #00ffff;
+    animation: pulse-bait 0.9s infinite alternate;
+}
+
+.clickbait-btn:hover {
+    background-color: #ffff00;
+    color: #0000ff;
+}
+
+@keyframes pulse-bait {
+    from {
+        transform: scale(1);
+    }
+    to {
+        transform: scale(1.08);
+    }
+}
+
+/* =========================================
+   6. BOTTOM SUBSECTION (Sources & Text Size)
+   ========================================= */
+.bottom-bar {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    background-color: var(--bg-panel);
+    padding: 1rem 1.5rem;
+    align-items: center;
+}
+
+.sources-section {
+    border-right: 2px solid var(--border-color);
+    padding-right: 1rem;
+}
+
+.sources-section h3 {
+    color: var(--gold-primary);
+    font-size: 1.1rem;
+    margin-bottom: 0.3rem;
+}
+
+.text-size-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    padding-left: 1rem;
+}
+
+#font-slider {
+    accent-color: var(--gold-primary);
+    cursor: pointer;
+}
+
+#font-percentage {
+    font-weight: bold;
+    min-width: 3.2rem;
+}
+
+/* =========================================
+   7. RESPONSIVE ADJUSTMENT FOR SMALL SCREENS
+   ========================================= */
+@media (max-width: 768px) {
+    .main-grid,
+    .bottom-bar {
+        grid-template-columns: 1fr;
+    }
+
+    .description-box,
+    .sources-section {
+        border-right: none;
+        border-bottom: 2px solid var(--border-color);
+    }
+}

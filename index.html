@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elden Ring - Everything for Beginners</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- Top Navigation Bar -->
+  <header>
+      <nav class="navbar">
+          <div class="nav-left">
+              <!-- Replace src with your logo file later -->
+              <a href="index.html" class="logo">
+                  <img src="img/logo.png" alt="Elden Ring Guide" id="site-logo">
+              </a>
+              <button id="lang-toggle" type="button">FR / EN</button>
+          </div>
+
+          <div class="nav-links">
+              <a href="index.html" class="nav-btn" data-i18n="nav_home">Home Page</a>
+              <a href="equipment.html" class="nav-btn" data-i18n="nav_equipment">Equipment</a>
+              <a href="zones.html" class="nav-btn" data-i18n="nav_zones">Zones</a>
+              <a href="ameliorations.html" class="nav-btn" data-i18n="nav_improvements">Optional improvements</a>
+          </div>
+
+          <div class="nav-right">
+              <button id="dark-mode-toggle" type="button" data-i18n="dark_mode">Dark mode</button>
+          </div>
+      </nav>
+  </header>
+
+  <!-- Main Layout Container (Left Column + Right Column) -->
+  <main class="main-grid">
+      
+      <!-- Left Enclosed Column: Game Description -->
+      <aside class="description-box">
+          <h2 data-i18n="desc_title">Description of the game</h2>
+          <p data-i18n="desc_text">
+              <!-- Write your own description of Elden Ring here -->
+              Elden Ring is an open-world RPG made by FromSoftware. It's a massive action-packed world that can be 
+              highly challenging to beginners. It's expected to struggle at the beginning and this site is made 
+              just for people like you! The goal is to help you with your journey through this giant world so you 
+              can experience the beauty of it, without being stuck on some hard boss.
+          </p>
+      </aside>
+
+      <!-- Right Side: Title, Navigation Questions, and Dark Pattern -->
+      <section class="right-column">
+          
+          <!-- Title & Questions Area -->
+          <div class="hero-section">
+              <div class="title-block">
+                  <h1>Elden Ring</h1>
+                  <p class="subtitle" data-i18n="subtitle">Everything for beginners</p>
+              </div>
+
+              <ul class="question-list">
+                  <li>
+                      <span data-i18n="q_equip">You don't know what to use?</span>
+                      <a href="equipment.html" class="action-btn" data-i18n="btn_equip">Equipment</a>
+                  </li>
+                  <li>
+                      <span data-i18n="q_zones">You're lost and you don't know where to go?</span>
+                      <a href="zones.html" class="action-btn" data-i18n="btn_zones">Zones</a>
+                  </li>
+                  <li>
+                      <span data-i18n="q_boost">You only want a little boost?</span>
+                      <a href="ameliorations.html" class="action-btn" data-i18n="btn_boost">Improvements</a>
+                  </li>
+              </ul>
+          </div>
+
+          <!-- Bottom Right: Dark Pattern (Clickbait Box) -->
+          <div class="clickbait-box">
+              <h2 data-i18n="clickbait_title">Do you want free runes?</h2>
+              <!-- Links to your 5th page (e.g., trap.html or runes.html) -->
+              <a href="runes.html" class="clickbait-btn" data-i18n="clickbait_btn">Click Here!!!</a>
+          </div>
+
+      </section>
+  </main>
+
+  <!-- Bottom Subsection: Sources & Text Size Slider -->
+  <footer class="bottom-bar">
+      <div class="sources-section">
+          <h3 data-i18n="sources_title">Sources</h3>
+          <p id="sources-content">
+              <!-- Add your sources here later -->
+          </p>
+      </div>
+
+      <div class="text-size-section">
+          <label for="font-slider" data-i18n="text_size">Text size</label>
+          <input type="range" id="font-slider" min="75" max="150" value="100">
+          <span id="font-percentage">100%</span>
+      </div>
+  </footer>
+
+</body>
+</html>
