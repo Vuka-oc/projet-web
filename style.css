@@ -493,3 +493,79 @@ body {
         grid-template-columns: 1fr;
     }
 }
+
+/* =========================================
+   10. UPGRADES PAGE LAYOUT (amelarmes.html)
+   ========================================= */
+.upgrades-main {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.upgrade-intro {
+    padding: 1.5rem 2rem;
+    background-color: var(--bg-panel);
+    border-bottom: 2px solid var(--border-color);
+}
+
+.upgrade-intro h1,
+.upgrade-intro h2 {
+    font-size: 1.9rem;
+    color: var(--gold-primary);
+    margin-bottom: 0.6rem;
+}
+
+.upgrade-intro p {
+    line-height: 1.6;
+}
+
+.section-divider {
+    border: none;
+    height: 8px;
+    background-color: var(--gold-primary);
+    border-top: 2px solid var(--gold-bright);
+    border-bottom: 2px solid var(--border-color);
+    margin: 0;
+}
+
+.upgrade-row {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 1.5rem;
+    align-items: start;
+    padding: 1.5rem 2rem;
+    border-bottom: 1px solid var(--border-color);
+    background-color: var(--bg-main);
+}
+
+.upgrade-group .upgrade-row:nth-child(odd) {
+    background-color: var(--bg-panel);
+}
+
+.upgrade-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+.upgrade-name {
+    font-size: 1.4rem;
+    color: var(--gold-primary);
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 0.3rem;
+}
+
+.upgrade-desc {
+    line-height: 1.6;
+}
+
+.upgrade-media .media-slot img {
+    height: 180px;
+}
+
+@media (max-width: 768px) {
+    .upgrade-row {
+        grid-template-columns: 1fr;
+    }
+}
