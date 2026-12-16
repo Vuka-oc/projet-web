@@ -3,11 +3,97 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Titre de mon site</title>
+  <title>Elden Ring - Optional Improvements</title>
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
 <body>
+
+  <!-- Top Navigation Bar (Same for every page) -->
+  <header>
+      <nav class="navbar">
+          <div class="nav-left">
+              <a href="index.html" class="logo">
+                  <img src="img/logo.png" alt="Elden Ring Guide" id="site-logo">
+              </a>
+              <button id="lang-toggle" type="button">FR / EN</button>
+          </div>
+
+          <div class="nav-links">
+              <a href="index.html" class="nav-btn" data-i18n="nav_home">Home Page</a>
+              <a href="equipment.html" class="nav-btn" data-i18n="nav_equipment">Equipment</a>
+              <a href="zones.html" class="nav-btn" data-i18n="nav_zones">Zones</a>
+              <a href="ameliorations.html" class="nav-btn" data-i18n="nav_improvements">Optional improvements</a>
+          </div>
+
+          <div class="nav-right">
+              <button id="dark-mode-toggle" type="button" data-i18n="dark_mode">Dark mode</button>
+          </div>
+      </nav>
+  </header>
+
+  <!-- Main Optional Improvements Content -->
+  <main class="improvements-main">
+
+      <!-- Short Explanation at the Top -->
+      <section class="improvements-intro">
+          <h1 data-i18n="imp_page_title">Optional Improvements</h1>
+          <p data-i18n="imp_intro_text">
+            This page will contain two items that i find very useful to making the game much easier. Don't feel bad if you feel the need to get them and use them, since again, this is a very difficult game.
+          </p>
+      </section>
+
+      <!-- 1. Bloodflame Blade -->
+      <section class="improvement-row">
+          <div class="improvement-info">
+              <h2 class="improvement-name" data-i18n="imp_1_title">Bloodflame Blade</h2>
+              <p class="improvement-desc" data-i18n="imp_1_desc">
+                  Bloodflame Blade is an incatation that makes your weapon do bonus fire damage and, more importantly, apply more bleed build-up to enemies. It can be found in an incantation scarab (yellow scarab) just to the north of the Rose church, which is on the west side of Liurnia. You can purchase a Seal to cast it with at the roundtable for only 800 runes, and in total to be able to cast the incantation you'll need 12 faith and 10 arcane.
+              </p>
+          </div>
+
+          <div class="improvement-media">
+              <figure class="media-slot">
+                  <img src="img/bloodflame-blade-map.png" alt="Bloodflame Blade map screenshot">
+                  <figcaption data-i18n="img_map">Screenshot of the map</figcaption>
+              </figure>
+          </div>
+      </section>
+
+      <!-- 2. Mimic Tear -->
+      <section class="improvement-row">
+          <div class="improvement-info">
+              <h2 class="improvement-name" data-i18n="imp_2_title">Mimic Tear</h2>
+              <p class="improvement-desc" data-i18n="imp_2_desc">
+                  The Mimic Tear is the best summon in the game. What it does is that it summons another you, so you can do a 2v1 against the boss. It can be found in Nokron which can be accessed after defeating Starscourge Radahn, through the big hole made in limgrave (indicated by a red banner on the map). After going down the hole and following the path, you'll fight a boss, which is the mimic tear. It'll copy your equipped items and fight you like that. After that, you can just follow the left wall across the bridge until you get to the next site of grace. Do a couple of jumps across the guardrails towards the big center building in which you'll be able to access the chest containing the Mimic Tear for two Stonesword keys (can be purchased at the Roundtable Hold).
+              </p>
+          </div>
+
+          <div class="improvement-media">
+              <figure class="media-slot">
+                  <img src="img/mimic-tear-map.png" alt="Mimic Tear map screenshot">
+                  <figcaption data-i18n="img_map">Screenshot of the map</figcaption>
+              </figure>
+          </div>
+      </section>
+
+  </main>
+
+  <!-- Bottom Subsection (Same for every page) -->
+  <footer class="bottom-bar">
+      <div class="sources-section">
+          <h3 data-i18n="sources_title">Sources</h3>
+          <p id="sources-content">
+              Only in-game information
+          </p>
+      </div>
+
+      <div class="text-size-section">
+          <label for="font-slider" data-i18n="text_size">Text size</label>
+          <input type="range" id="font-slider" min="75" max="150" value="100">
+          <span id="font-percentage">100%</span>
+      </div>
+  </footer>
 
 </body>
 </html>

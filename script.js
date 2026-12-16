@@ -92,6 +92,12 @@ const translations = {
         glove_9_desc: "Write where to find Ghost Glovewort 9...",
         glove_10_title: "Great Ghost Glovewort",
         glove_10_desc: "Write where to find Great Ghost Glovewort...",
+        imp_page_title: "Optional Improvements",
+        imp_intro_text: "Write a short explanation here of what this page covers (optional boosts that make the game easier for beginners)...",
+        imp_1_title: "Bloodflame Blade",
+        imp_1_desc: "Write what to do, where to get Bloodflame Blade, and how to use it here...",
+        imp_2_title: "Mimic Tear",
+        imp_2_desc: "Write what to do, where to get Mimic Tear, and how to use it here...",
     },
     fr: {
         nav_home: "Page d'accueil",
@@ -185,6 +191,12 @@ const translations = {
         glove_9_desc: "Écrivez où trouver le Muguet mortuaire 9...",
         glove_10_title: "Grand muguet mortuaire",
         glove_10_desc: "Écrivez où trouver le Grand muguet mortuaire...",
+        imp_page_title: "Améliorations optionnelles",
+        imp_intro_text: "Écrivez ici une brève explication de ce que contient cette page (des bonus optionnels pour faciliter le jeu aux débutants)...",
+        imp_1_title: "Lame de flamme sanglante",
+        imp_1_desc: "Écrivez ce qu'il faut faire, où obtenir Lame de flamme sanglante et comment l'utiliser ici...",
+        imp_2_title: "Larme mimétique",
+        imp_2_desc: "Écrivez ce qu'il faut faire, où obtenir la Larme mimétique et comment l'utiliser ici...",
     }
 };
 
