@@ -19,7 +19,7 @@ const translations = {
         clickbait_title: "Do you want free runes?",
         clickbait_btn: "Click Here!!!",
         sources_title: "Sources",
-        sources_content: "Only in-game information, with assistance from Gemini to make the for of the site",
+        sources_content: "Only in-game information, with assistance from Gemini to make the form of the site",
         text_size: "Text size",
         bhf_title: "Bloodhound's fang",
         bhf_desc: "The Bloodhound's fang is one of the most versatile weapons in the entire game. It has good strength and dexterity scaling, so you can put levels in each of those two stats and thus have more total levels for your damage at the end, than with other weapons. This weapon has native bleed scaling too, so you can put points into arcane if you prefer doing bleed damage. This weapon can be obtained after beating a Bloodhoun Knight in the Forlorn Hound Evergaol just southeast from where you start the game, so it's pretty early into the game. This weapon requires 18 strength and 17 dexterity to wield, so it's not that difficult to meet the requirements, and after you've done so, you've got yourself one of the best weapons in the game!",
